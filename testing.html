@@ -172,6 +172,7 @@
     <li class="level1 nav-leaf"><a href="quick-example.html">Quick Example</a></li>
     <li class="level1 nav-leaf"><a href="serializers.html">Serializers</a></li>
     <li class="level1 active nav-leaf"><a href="#">Testing</a></li>
+    <li class="level1 nav-leaf"><a href="migration.html">Migration Guide</a></li>
   </ul>
 
 </nav>
@@ -210,7 +211,7 @@
         <h2 id="munit-testkit" class="section"><a class="anchor-link left" href="#munit-testkit"><i class="icofont-laika link">&#xef71;</i></a>MUnit Testkit</h2>
         <p>The <code>fs2-kafka-vulcan-testkit-munit</code> module provides an <a href="https://scalameta.org/munit/">MUnit</a> fixture for checking whether Vulcan codecs are compatible with subjects in a schema registry.</p>
         <p>To get started with <a href="https://scala-sbt.org">sbt</a>, add the following line to your <code>build.sbt</code> file.</p>
-        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan-testkit-munit&quot;</span><span> % </span><span class="string-literal">&quot;5.0.0-M1&quot;</span></code></pre>
+        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan-testkit-munit&quot;</span><span> % </span><span class="string-literal">&quot;5.0.0-RC1&quot;</span></code></pre>
         <p>Following is a quick example showing how the module can be used.</p>
         <pre><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">effect</span><span>.</span><span class="type-name">IO</span><span>
 </span><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">effect</span><span>.</span><span class="identifier">unsafe</span><span>.</span><span class="identifier">implicits</span><span>.</span><span class="identifier">global</span><span>

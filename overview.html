@@ -172,6 +172,7 @@
     <li class="level1 nav-leaf"><a href="quick-example.html">Quick Example</a></li>
     <li class="level1 nav-leaf"><a href="serializers.html">Serializers</a></li>
     <li class="level1 nav-leaf"><a href="testing.html">Testing</a></li>
+    <li class="level1 nav-leaf"><a href="migration.html">Migration Guide</a></li>
   </ul>
 
 </nav>
@@ -200,13 +201,14 @@
 
         <h1 id="overview" class="title">Overview</h1>
         <p>The <code>fs2-kafka-vulcan</code> module provides <a href="https://avro.apache.org">Avro</a> support for <a href="https://typelevel.org/fs2-kafka">FS2 Kafka</a> using <a href="https://typelevel.org/vulcan">Vulcan</a>. Schemas are stored in a schema registry implementing the <a href="https://docs.confluent.io/platform/current/schema-registry/develop/api.html">Confluent Schema Registry REST API</a>, like <a href="https://github.com/confluentinc/schema-registry">Confluent Schema Registry</a> and <a href="https://github.com/Aiven-Open/karapace">Karapace</a>, using <a href="https://github.com/http4s/http4s-schema-registry">http4s-schema-registry</a>. Records use the same wire format as the Confluent serializers.</p>
-        <p>Documentation is kept up-to-date, currently documenting v5.0.0-M1 on Scala 3.3.</p>
+        <p>Documentation is kept up-to-date, currently documenting v5.0.0-RC1 on Scala 3.3.</p>
         
         <h2 id="getting-started" class="section"><a class="anchor-link left" href="#getting-started"><i class="icofont-laika link">&#xef71;</i></a>Getting Started</h2>
         <p>To get started with <a href="https://scala-sbt.org">sbt</a>, add the following line to your <code>build.sbt</code> file.</p>
-        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan&quot;</span><span> % </span><span class="string-literal">&quot;5.0.0-M1&quot;</span></code></pre>
+        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan&quot;</span><span> % </span><span class="string-literal">&quot;5.0.0-RC1&quot;</span></code></pre>
         <p>Published for Scala 2.13 and 3.3.</p>
         <p>For changes between versions, please refer to the <a href="https://github.com/typelevel/fs2-kafka-vulcan/releases">release notes</a>.</p>
+        <p>To upgrade from 4.x, refer to the <a href="migration.html">migration guide</a>.</p>
         <p>For checking whether codecs are compatible with a schema registry in tests, there is a <a href="testing.html#munit-testkit">MUnit testkit</a>.</p>
         
         <h3 id="signatures" class="section"><a class="anchor-link left" href="#signatures"><i class="icofont-laika link">&#xef71;</i></a>Signatures</h3>
@@ -221,7 +223,7 @@
         <p>To use the latest snapshot release, add the following lines to your <code>build.sbt</code> file.</p>
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">resolvers</span><span> += </span><span class="type-name">Resolver</span><span>.</span><span class="identifier">sonatypeCentralSnapshots</span><span>
 
-</span><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan&quot;</span><span> % </span><span class="string-literal">&quot;5.0-1e5e525-SNAPSHOT&quot;</span></code></pre>
+</span><span class="identifier">libraryDependencies</span><span> += </span><span class="string-literal">&quot;org.typelevel&quot;</span><span> %% </span><span class="string-literal">&quot;fs2-kafka-vulcan&quot;</span><span> % </span><span class="string-literal">&quot;5.0-e917aba-SNAPSHOT&quot;</span></code></pre>
         
         <h2 id="dependencies" class="section"><a class="anchor-link left" href="#dependencies"><i class="icofont-laika link">&#xef71;</i></a>Dependencies</h2>
         <p>Refer to the table below for dependencies and version support across modules.</p>
