@@ -41,6 +41,17 @@ object Generators {
   val testRecordsV2: Gen[TestRecordV2] =
     Gen.zip(strings, Arbitrary.arbitrary[Int]).map { case (name, number) => TestRecordV2(name, number) }
 
+  val testTrees: Gen[TestTree] = {
+    def tree(depth: Int): Gen[TestTree] =
+      for {
+        name <- strings
+        size <- if (depth > 0) Gen.choose(0, 3) else Gen.const(0)
+        children <- Gen.listOfN(size, tree(depth - 1))
+      } yield TestTree(name, children)
+
+    tree(depth = 3)
+  }
+
   implicit val byteVectorShow: Show[ByteVector] =
     Show.fromToString
 
