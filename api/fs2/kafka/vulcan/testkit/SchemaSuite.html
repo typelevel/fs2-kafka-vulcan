@@ -1,0 +1,2472 @@
+<!DOCTYPE html><html data-pathToRoot="../../../../" data-rawLocation="fs2/kafka/vulcan/testkit/SchemaSuite" data-dynamicSideMenu="false"><head><meta charset="utf-8"></meta><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"></meta><title>SchemaSuite</title><link rel="canonical" href="https://typelevel.org/fs2-kafka-vulcan/api/fs2/kafka/vulcan/testkit/SchemaSuite.html"></link><link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.ico"></link><script type="text/javascript" src="../../../../scripts/theme.js"></script><script type="text/javascript" src="../../../../scripts/searchData.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/scastieConfiguration.js" defer="true"></script><link rel="stylesheet" href="../../../../styles/theme/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/components/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/components/button/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/layout/bundle.css"></link><link rel="stylesheet" href="../../../../styles/dotty-icons.css"></link><link rel="stylesheet" href="../../../../styles/filter-bar.css"></link><link rel="stylesheet" href="../../../../styles/searchbar.css"></link><link rel="stylesheet" href="../../../../styles/social-links.css"></link><link rel="stylesheet" href="../../../../styles/versions-dropdown.css"></link><link rel="stylesheet" href="../../../../styles/content-contributors.css"></link><script type="text/javascript" src="../../../../hljs/highlight.pack.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/hljs-scala3.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/ux.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/common/component.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/common/utils.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/FilterBar.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/DocumentableList.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/Input.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/FilterGroup.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/Filter.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/scaladoc-scalajs.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/contributors.js" defer="true"></script><script type="text/javascript" src="https://d3js.org/d3.v6.min.js" defer="true"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/graphlib-dot@0.6.2/dist/graphlib-dot.min.js" defer="true"></script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/dagre-d3/0.6.1/dagre-d3.min.js" defer="true"></script><script type="text/javascript" src="https://scastie.scala-lang.org/embedded.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/data.js" defer="true"></script><script>var pathToRoot = "../../../../";</script></head><body><div id=""><div id="header" class="body-small"><div class="header-container-left"><a href="../../../../" class="logo-container"><span id="project-logo" class="project-logo"><img src="../../../../project-logo/logo.svg"></img></span><span id="dark-project-logo" class="project-logo"><img src="../../../../project-logo/logo.svg"></img></span><span class="project-name h300">FS2 Kafka Vulcan</span></a><span onclick="dropdownHandler(event)" class="text-button with-arrow" id="dropdown-trigger"><a><div class="projectVersion">v5.0.0-M1</div></a></span><div id="version-dropdown" class="dropdown-menu"></div></div><div class="header-container-right"><button id="search-toggle" class="icon-button"></button><span id="theme-toggle" class="icon-button"></span><span id="mobile-menu-toggle" class="icon-button hamburger"></span></div></div><div id="mobile-menu"><div class="mobile-menu-header body-small"><span class="mobile-menu-logo"><span id="project-logo" class="project-logo"><img src="../../../../project-logo/logo.svg"></img></span><span id="dark-project-logo" class="project-logo"><img src="../../../../project-logo/logo.svg"></img></span><span class="project-name h300">FS2 Kafka Vulcan</span></span><button id="mobile-menu-close" class="icon-button close"></button></div><div class="mobile-menu-container body-medium"><input id="mobile-scaladoc-searchbar-input" class="scaladoc-searchbar-input" type="search" placeholder="Find anything"></input><span id="mobile-theme-toggle" class="mobile-menu-item mode"></span></div></div><span id="mobile-sidebar-toggle" class="floating-button"></span><div id="leftColumn" class="body-small"><div class="switcher-container"><a id="api-nav-button" class="switcher h100 selected" href="../../../../index.html">API</a></div><nav id="api-nav" class="side-menu"><div class="ni n0 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../../vulcan.html"><span class="micon pa"></span><span>fs2.kafka.vulcan</span></a></span><div class="ni n1 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../testkit.html"><span class="micon pa"></span><span>testkit</span></a></span><div class="ni n2 "><span class="nh "><a href="AssertableCompatibilityChecker.html"><span class="micon tr"></span><span>AssertableCompatibilityChecker</span></a></span></div><div class="ni n2 "><span class="nh "><a href="CompatibilityChecker.html"><span class="micon tr"></span><span>CompatibilityChecker</span></a></span></div><div class="ni n2 expanded"><span class="nh h100 selected"><a href="#"><span class="micon tr"></span><span>SchemaSuite</span></a></span></div></div><div class="ni n1 "><span class="nh "><a href="../AvroDeserializer$.html"><span class="micon ob"></span><span>AvroDeserializer</span></a></span></div><div class="ni n1 "><span class="nh "><a href="../AvroDeserializer.html"><span class="micon cl"></span><span>AvroDeserializer</span></a></span></div><div class="ni n1 "><span class="nh "><a href="../AvroSerializer$.html"><span class="micon ob"></span><span>AvroSerializer</span></a></span></div><div class="ni n1 "><span class="nh "><a href="../AvroSerializer.html"><span class="micon cl"></span><span>AvroSerializer</span></a></span></div><div class="ni n1 "><span class="nh "><a href="../SubjectNameStrategy.html"><span class="micon cl"></span><span>SubjectNameStrategy</span></a></span></div><div class="ni n1 "><span class="nh "><a href="../SubjectNameStrategy$.html"><span class="micon ob"></span><span>SubjectNameStrategy</span></a></span></div></div></nav></div><div id="footer" class="body-small"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/typelevel/fs2-kafka-vulcan"><button class="icon-button gh"></button></a><a href="https://discord.gg/fjqZMuqzAp"><button class="icon-button discord"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div><div id="scaladoc-searchBar"></div><div id="main"><div class="breadcrumbs container"><a href="../../../../index.html">FS2 Kafka Vulcan</a>/<a href="../../vulcan.html">fs2.kafka.vulcan</a>/<a href="../testkit.html">fs2.kafka.vulcan.testkit</a>/<a href="SchemaSuite.html">SchemaSuite</a></div><div id="content" class="body-medium"><div><div class="cover-header">
+ <span class="icon"><span class="micon tr"></span></span>
+ <h1 class="h600 single">SchemaSuite</h1>
+</div>
+<div class="fqname body-large">
+ <span>fs2.kafka.vulcan.testkit.SchemaSuite</span>
+</div>
+<div class="main-signature mono-small-block">
+ <div class="signature">
+  <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="SchemaSuite.html" t="n" class="documentableName ">SchemaSuite</a><span t="k"> extends </span><span data-unresolved-link="" t="t">FunSuite</span></span><span class="signature-long"></span>
+ </div>
+</div>
+<div class="cover">
+ <div class="doc">
+  <p><span><span>Provides MUnit fixtures for checking the compatibility of codecs with a schema registry.</span></span></p>
+ </div>
+ <section id="attributes">
+  <h2 class="h500">Attributes</h2>
+  <dl class="attributes">
+   <dt class="body-small">Source</dt>
+   <dd class="body-medium">
+    <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/modules/fs2-kafka-vulcan-testkit-munit/src/main/scala/fs2/kafka/vulcan/testkit/SchemaSuite.scala#L47" target="_blank">SchemaSuite.scala</a>
+   </dd>
+   <dt class="body-small">Graph</dt>
+   <dd class="body-medium">
+    <div id="inheritance-diagram" class="diagram-class showGraph">
+     <button type="button" class="label-only-button" onclick="zoomOut()">Reset zoom</button><button type="button" class="label-only-button" onclick="hideGraph()">Hide graph</button><button type="button" class="label-only-button" onclick="showGraph()">Show graph</button>
+     <svg id="graph"></svg>
+     <script type="text/dot" id="dot"> digraph g {
+ node0 [id=node0, label="<span style=\"color: #FFFFFF;\">trait <a href=\"SchemaSuite.html\" t=\"n\">SchemaSuite</a></span>", class="trait vertex"];
+node1 [id=node1, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">FunSuite</span></span>", class="class vertex"];
+node2 [id=node2, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Suite</span></span>", class="class vertex"];
+node3 [id=node3, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Object</span></span>", class="class vertex"];
+node4 [id=node4, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Any</span></span>", class="class vertex"];
+node5 [id=node5, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Matchable</span></span>", class="trait vertex"];
+node6 [id=node6, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">PlatformSuite</span></span>", class="trait vertex"];
+node7 [id=node7, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">BaseFunSuite</span></span>", class="trait vertex"];
+node8 [id=node8, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Assertions</span></span>", class="trait vertex"];
+node9 [id=node9, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">CompileErrorMacro</span></span>", class="trait vertex"];
+node10 [id=node10, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">FunFixtures</span></span>", class="trait vertex"];
+node11 [id=node11, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">TestOptionsConversions</span></span>", class="trait vertex"];
+node12 [id=node12, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">TestTransforms</span></span>", class="trait vertex"];
+node13 [id=node13, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">SuiteTransforms</span></span>", class="trait vertex"];
+node14 [id=node14, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">ValueTransforms</span></span>", class="trait vertex"];
+node15 [id=node15, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">EventuallyTransforms</span></span>", class="trait vertex"];
+
+
+ node0 -> node1;
+node1 -> node2;
+node2 -> node3;
+node3 -> node4;
+node3 -> node5;
+node5 -> node4;
+node2 -> node6;
+node6 -> node3;
+node1 -> node7;
+node7 -> node2;
+node7 -> node8;
+node8 -> node3;
+node8 -> node9;
+node9 -> node3;
+node7 -> node10;
+node10 -> node3;
+node7 -> node11;
+node11 -> node3;
+node7 -> node12;
+node12 -> node3;
+node7 -> node13;
+node13 -> node3;
+node7 -> node14;
+node14 -> node3;
+node7 -> node15;
+node15 -> node3;
+
+}
+</script>
+    </div>
+   </dd>
+   <dt class="body-small">Supertypes</dt>
+   <dd class="body-medium">
+    <div class="mono-small-block supertypes">
+     <div>
+      class <span data-unresolved-link="" t="n">FunSuite</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">BaseFunSuite</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">EventuallyTransforms</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">ValueTransforms</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">SuiteTransforms</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">TestTransforms</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">TestOptionsConversions</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">FunFixtures</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">Assertions</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">CompileErrorMacro</span>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Suite</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">PlatformSuite</span>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Object</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">Matchable</span>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Any</span>
+     </div>
+     <span class="show-all-code show-content text-button h100">Show all</span>
+    </div>
+   </dd>
+  </dl>
+ </section>
+</div>
+<section id="members-list">
+ <h2 class="h500">Members list</h2>
+ <div class="documentableFilter">
+  <div class="filtersContainer"></div>
+  <input class="filterableInput" placeholder="Filter by any phrase" data-test-id="filterBarInput" type="search"><button class="clearButton label-only-button" data-test-id="filterBarClearButton">Clear all</button>
+ </div>
+ <div class="membersList expand">
+  <div class="tabs">
+   <div class="contents">
+    <section id="Type-members">
+     <div data-togglable="Type members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Type members" class="h400">Type members</h3>
+      </div>
+      <section id="Inherited-classlikes">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited classlikes</h4>
+        </div>
+        <div class="documentableElement" data-f-inherited="FunFixtures">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">class </span></span><a href="../../../../munit/FunFixtures$FunFixture.html" t="n" class="documentableName ">FunFixture</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="../../../../munit/FunFixtures$FunFixture.html">FunFixtures</a>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunFixtures.scala#L9" target="_blank">FunFixtures.scala</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-inherited="FunFixtures">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="../../../../munit/FunFixtures$FunFixture$.html" t="n" class="documentableName ">FunFixture</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="../../../../munit/FunFixtures$FunFixture$.html">FunFixtures</a>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunFixtures.scala#L38" target="_blank">FunFixtures.scala</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="final" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">class </span></span><a href="../../../../munit/SuiteTransforms$SuiteTransform.html" t="n" class="documentableName ">SuiteTransform</a>(<span t="k"></span><span t="k">val </span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">fn</span>: (<a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>])<span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>])<span t="k"> extends </span>(<a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>])<span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>]</span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="../../../../munit/SuiteTransforms$SuiteTransform.html">SuiteTransforms</a>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L9" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait (<a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>])<span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>]
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="final" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">class </span></span><a href="../../../../munit/TestTransforms$TestTransform.html" t="n" class="documentableName ">TestTransform</a>(<span t="k"></span><span t="k">val </span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">fn</span>: <span data-unresolved-link="" t="t">Test</span><span t="k"> =&gt; </span><span data-unresolved-link="" t="t">Test</span>)<span t="k"> extends </span><span data-unresolved-link="" t="t">Test</span><span t="k"> =&gt; </span><span data-unresolved-link="" t="t">Test</span></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="../../../../munit/TestTransforms$TestTransform.html">TestTransforms</a>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L10" target="_blank">TestTransforms.scala</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Test</span><span t="k"> =&gt; </span><span data-unresolved-link="" t="t">Test</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="final" data-f-inherited="ValueTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">class </span></span><a href="../../../../munit/ValueTransforms$ValueTransform.html" t="n" class="documentableName ">ValueTransform</a>(<span t="k"></span><span t="k">val </span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">fn</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/PartialFunction.html" t="t">PartialFunction</a>[<span data-unresolved-link="" t="t">Any</span>, <a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/Future.html" t="t">Future</a>[<span data-unresolved-link="" t="t">Any</span>]])<span t="k"> extends </span><span data-unresolved-link="" t="t">Any</span><span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Option.html" t="t">Option</a>[<a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/Future.html" t="t">Future</a>[<span data-unresolved-link="" t="t">Any</span>]]</span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="../../../../munit/ValueTransforms$ValueTransform.html">ValueTransforms</a>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/ValueTransforms.scala#L10" target="_blank">ValueTransforms.scala</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Any</span><span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Option.html" t="t">Option</a>[<a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/Future.html" t="t">Future</a>[<span data-unresolved-link="" t="t">Any</span>]]
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-types">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited types</h4>
+        </div>
+        <div class="documentableElement" id="AfterEach-0" data-f-keywords="final" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">type </span></span><a href="SchemaSuite.html#AfterEach-0" t="n" class="documentableName ">AfterEach</a> = <span data-unresolved-link="" t="t">AfterEach</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L19" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="BeforeEach-0" data-f-keywords="final" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">type </span></span><a href="SchemaSuite.html#BeforeEach-0" t="n" class="documentableName ">BeforeEach</a> = <span data-unresolved-link="" t="t">BeforeEach</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L18" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="Fixture-0" data-f-keywords="final" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">type </span></span><a href="SchemaSuite.html#Fixture-0" t="n" class="documentableName ">Fixture</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>] = <span data-unresolved-link="" t="t">Fixture</span>[<span data-unresolved-link="" t="t">T</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L16" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="Test-0" data-f-keywords="final" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">type </span></span><a href="SchemaSuite.html#Test-0" t="n" class="documentableName ">Test</a> = <span data-unresolved-link="" t="t">Test</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L17" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="TestValue-0" data-f-keywords="final" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">type </span></span><a href="SchemaSuite.html#TestValue-0" t="n" class="documentableName ">TestValue</a> = <a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/Future.html" t="t">Future</a>[<span data-unresolved-link="" t="t">Any</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>The value produced by test bodies.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>The value produced by test bodies.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L15" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+    <section id="Value-members">
+     <div data-togglable="Value members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Value members" class="h400">Value members</h3>
+      </div>
+      <section id="Concrete-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Concrete methods</h4>
+        </div>
+        <div class="documentableElement" id="compatibilityChecker-f4">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#compatibilityChecker-f4" t="n" class="documentableName ">compatibilityChecker</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">schemaRegistryClient</span>: <a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/kernel/Resource.html" t="t">Resource</a>[<a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/IO.html" t="t">IO</a>, <a href="https://javadoc.io/doc/org.http4s/http4s-schema-registry_3/1.0.0-RC1/org/http4s/schemaregistry/SchemaRegistryClient.html" t="t">SchemaRegistryClient</a>[<a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/IO.html" t="t">IO</a>]], <span t="k"></span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a> = ...): <span data-unresolved-link="" t="t">Fixture</span>[<a href="AssertableCompatibilityChecker.html" t="t">AssertableCompatibilityChecker</a>[<a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/IO.html" t="t">IO</a>]]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span><span>Returns a fixture for a <a href="AssertableCompatibilityChecker.html">AssertableCompatibilityChecker</a> using a schema registry client acquired before all tests of the suite, and released after all tests of the suite</span>.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span><span>Returns a fixture for a <a href="AssertableCompatibilityChecker.html">AssertableCompatibilityChecker</a> using a schema registry client acquired before all tests of the suite, and released after all tests of the suite</span>.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/modules/fs2-kafka-vulcan-testkit-munit/src/main/scala/fs2/kafka/vulcan/testkit/SchemaSuite.scala#L54" target="_blank">SchemaSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="newCompatibilityChecker-fffff0ed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#newCompatibilityChecker-fffff0ed" t="n" class="documentableName ">newCompatibilityChecker</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">schemaRegistryClient</span>: <a href="https://javadoc.io/doc/org.http4s/http4s-schema-registry_3/1.0.0-RC1/org/http4s/schemaregistry/SchemaRegistryClient.html" t="t">SchemaRegistryClient</a>[<a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/IO.html" t="t">IO</a>]): <a href="AssertableCompatibilityChecker.html" t="t">AssertableCompatibilityChecker</a>[<a href="https://typelevel.org/cats-effect/api/3.x/cats/effect/IO.html" t="t">IO</a>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span><span>Returns an <a href="AssertableCompatibilityChecker.html">AssertableCompatibilityChecker</a> using the specified schema registry client</span>.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span><span>Returns an <a href="AssertableCompatibilityChecker.html">AssertableCompatibilityChecker</a> using the specified schema registry client</span>.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/modules/fs2-kafka-vulcan-testkit-munit/src/main/scala/fs2/kafka/vulcan/testkit/SchemaSuite.scala#L77" target="_blank">SchemaSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited methods</h4>
+        </div>
+        <div class="documentableElement" id="afterAll-94c" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#afterAll-94c" t="n" class="documentableName ">afterAll</a>(<span t="k"></span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Runs once after all test cases and after all suite-local fixtures have been tear down.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Runs once after all test cases and after all suite-local fixtures have been tear down.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L40" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="afterEach-4ec" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#afterEach-4ec" t="n" class="documentableName ">afterEach</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">context</span>: <span data-unresolved-link="" t="t">AfterEach</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Runs after each individual test case.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Runs after each individual test case.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L49" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assert-fffffa7e" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assert-fffffa7e" t="n" class="documentableName ">assert</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">cond</span>: <span t="k">=&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Asserts that the given condition is true.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Asserts that the given condition is true.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L31" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertEquals-3d7" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertEquals-3d7" t="n" class="documentableName ">assertEquals</a>[<span t="k"></span><span data-unresolved-link="" t="t">A</span>, <span t="k"></span><span data-unresolved-link="" t="t">B</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <span t="t">A</span>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <span t="t">B</span>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">compare</span>: <span data-unresolved-link="" t="t">Compare</span>[<span t="t">A</span>, <span t="t">B</span>], <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span><span>Asserts that two elements are equal according to the <code>Compare[A, B]</code> type-class</span>.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <div>
+               <p><span><span><span>Asserts that two elements are equal according to the <code>Compare[A, B]</code> type-class</span>.</span></span></p>
+               <p><span>By default, uses <code>==</code> to compare values. </span></p>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L127" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertEqualsDouble-fffffe63" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertEqualsDouble-fffffe63" t="n" class="documentableName ">assertEqualsDouble</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Double.html" t="t">Double</a>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Double.html" t="t">Double</a>, <span t="k"></span><span data-unresolved-link="" t="n">delta</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Double.html" t="t">Double</a>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Asserts that two doubles are equal to within a positive delta.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Asserts that two doubles are equal to within a positive delta.</span> If the expected value is infinity then the delta value is ignored. NaNs are considered equal: assertEquals(Double.NaN, Double.NaN, *) passes. </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L166" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertEqualsFloat-27a" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertEqualsFloat-27a" t="n" class="documentableName ">assertEqualsFloat</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Float.html" t="t">Float</a>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Float.html" t="t">Float</a>, <span t="k"></span><span data-unresolved-link="" t="n">delta</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Float.html" t="t">Float</a>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Asserts that two floats are equal to within a positive delta.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Asserts that two floats are equal to within a positive delta.</span> If the expected value is infinity then the delta value is ignored. NaNs are considered equal: assertEquals(Float.NaN, Float.NaN, *) passes. </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L186" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertMatches-c63" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertMatches-c63" t="n" class="documentableName ">assertMatches</a>[<span t="k"></span><span data-unresolved-link="" t="t">A</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">value</span>: <span t="t">A</span>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a> = ...)(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">predicate</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/PartialFunction.html" t="t">PartialFunction</a>[<span t="t">A</span>, <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>])(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Asserts that the given partial function is defined for the given value and that applying the partial function to the value returns true.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Asserts that the given partial function is defined for the given value and that applying the partial function to the value returns true.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L42" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertNoDiff-fffff7f1" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertNoDiff-fffff7f1" t="n" class="documentableName ">assertNoDiff</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Asserts that two strings are equal, ignoring non-visible differences such as whitespace.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Asserts that two strings are equal, ignoring non-visible differences such as whitespace.</span> Useful for comparing multiline strings. </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L79" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assertNotEquals-fffffb6a" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assertNotEquals-fffffb6a" t="n" class="documentableName ">assertNotEquals</a>[<span t="k"></span><span data-unresolved-link="" t="t">A</span>, <span t="k"></span><span data-unresolved-link="" t="t">B</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <span t="t">A</span>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <span t="t">B</span>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">compare</span>: <span data-unresolved-link="" t="t">Compare</span>[<span t="t">A</span>, <span t="t">B</span>]): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span><span>Asserts that two elements are not equal according to the <code>Compare[A, B]</code> type-class</span>.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <div>
+               <p><span><span><span>Asserts that two elements are not equal according to the <code>Compare[A, B]</code> type-class</span>.</span></span></p>
+               <p><span>By default, uses <code>==</code> to compare values. </span></p>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L96" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="assume-fffffdae" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#assume-fffffdae" t="n" class="documentableName ">assume</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">cond</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>, <span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Aborts the test if the given condition is false.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Aborts the test if the given condition is false.</span><span> In contrast with <code>assert</code>, a failed assumption does not fail the test, but rather marks it as skipped. </span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L58" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="beforeAll-94c" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#beforeAll-94c" t="n" class="documentableName ">beforeAll</a>(<span t="k"></span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Runs once before all test cases and before all suite-local fixtures are setup.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Runs once before all test cases and before all suite-local fixtures are setup.</span> An error in this method aborts the test suite. </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L37" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="beforeEach-5e9" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#beforeEach-5e9" t="n" class="documentableName ">beforeEach</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">context</span>: <span data-unresolved-link="" t="t">BeforeEach</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Runs before each individual test case.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Runs before each individual test case.</span> An error in this method aborts the test case. </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L46" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="clue-7ba" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#clue-7ba" t="n" class="documentableName ">clue</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">c</span>: <span data-unresolved-link="" t="t">Clue</span>[<span t="t">T</span>]): <span data-unresolved-link="" t="t">T</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L373" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="clues-ef2" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#clues-ef2" t="n" class="documentableName ">clues</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span data-unresolved-link="" t="t">Clue</span>[<span t="k">_</span>]*): <span data-unresolved-link="" t="t">Clues</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L377" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="compileErrors-fffff2ca" data-f-keywords="transparent,inline" data-f-inherited="CompileErrorMacro">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">transparent inline </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#compileErrors-fffff2ca" t="n" class="documentableName ">compileErrors</a>(<span t="k"></span><span t="k">inline </span><span data-unresolved-link="" t="n">code</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span><span>Return compilation errors as <code>String</code></span>.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <div>
+               <p><span><span><span>Return compilation errors as <code>String</code></span>.</span></span></p>
+               <p><span>Note: for reproducible results set <code>-pagewidth</code> scalac option to a fixed value, eg 80.</span></p>
+              </div>
+             </div>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">code</dt>
+              <dd class="body-medium">
+               <p><span>scala code that should not compile</span></p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Returns</dt>
+              <dd class="body-medium">
+               <p><span>formatted errors</span></p>
+              </dd>
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">CompileErrorMacro</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala-3/munit/internal/MacroCompat.scala#L54" target="_blank">MacroCompat.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="eventually-fffff260" data-f-inherited="EventuallyTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#eventually-fffff260" t="n" class="documentableName ">eventually</a>[<span t="k"></span><span data-unresolved-link="" t="t">A</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">body</span>: <span t="k">=&gt; </span><span t="t">A</span>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">options</span>: <span data-unresolved-link="" t="t">EventuallyOptions</span>, <span t="k"></span><span data-unresolved-link="" t="n">transform</span>: <span data-unresolved-link="" t="t">EventuallyTransform</span>[<span t="t">A</span>]): <span data-unresolved-link="" t="t">A</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Evaluates the effectful body until it succeeds or max retries are exhausted.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Evaluates the effectful body until it succeeds or max retries are exhausted.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">EventuallyTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/EventuallyTransforms.scala#L7" target="_blank">EventuallyTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="fail-a8e" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#fail-a8e" t="n" class="documentableName ">fail</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">message</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">clues</span>: <span data-unresolved-link="" t="t">Clues</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <span data-unresolved-link="" t="t">Nothing</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Unconditionally fails this test with the given message and optional clues.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Unconditionally fails this test with the given message and optional clues.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L292" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="fail-fffffcff" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#fail-fffffcff" t="n" class="documentableName ">fail</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">message</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">cause</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala.html#Throwable" t="t">Throwable</a>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <span data-unresolved-link="" t="t">Nothing</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Unconditionally fails this test with the given message and exception marked as the cause.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Unconditionally fails this test with the given message and exception marked as the cause.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L272" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="failComparison-fffff6b4" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#failComparison-fffff6b4" t="n" class="documentableName ">failComparison</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">message</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">obtained</span>: <span data-unresolved-link="" t="t">Any</span>, <span t="k"></span><span data-unresolved-link="" t="n">expected</span>: <span data-unresolved-link="" t="t">Any</span>, <span t="k"></span><span data-unresolved-link="" t="n">clues</span>: <span data-unresolved-link="" t="t">Clues</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <span data-unresolved-link="" t="t">Nothing</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Unconditionally fails this test due to result of comparing two values.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <div>
+               <p><span><span>Unconditionally fails this test due to result of comparing two values.</span></span></p>
+               <p><span>The only reason to use this method instead of <code>fail()</code> is if you want to allow comparing the two different values in the the IntelliJ GUI diff viewer. </span></p>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L320" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="failSuite-a8e" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#failSuite-a8e" t="n" class="documentableName ">failSuite</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">message</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>, <span t="k"></span><span data-unresolved-link="" t="n">clues</span>: <span data-unresolved-link="" t="t">Clues</span> = ...)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>, <span t="k"></span><span data-unresolved-link="" t="n">diffOptions</span>: <span data-unresolved-link="" t="t">DiffOptions</span>): <span data-unresolved-link="" t="t">Nothing</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Unconditionally fail this test case and cancel all the subsequent tests in this suite.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Unconditionally fail this test case and cancel all the subsequent tests in this suite.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L348" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="intercept-fffff8e0" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#intercept-fffff8e0" t="n" class="documentableName ">intercept</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span><span t="k"> &lt;: </span><a href="https://www.scala-lang.org/api/2.13.18/scala.html#Throwable" t="t">Throwable</a>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">body</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">T</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/reflect/ClassTag.html" t="t">ClassTag</a>[<span t="t">T</span>], <span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <span data-unresolved-link="" t="t">T</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Evalutes the given expression and asserts that an exception of type T is thrown.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Evalutes the given expression and asserts that an exception of type T is thrown.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L204" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="interceptMessage-fffff585" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#interceptMessage-fffff585" t="n" class="documentableName ">interceptMessage</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span><span t="k"> &lt;: </span><a href="https://www.scala-lang.org/api/2.13.18/scala.html#Throwable" t="t">Throwable</a>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">expectedExceptionMessage</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>)(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">body</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">T</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/reflect/ClassTag.html" t="t">ClassTag</a>[<span t="t">T</span>], <span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <span data-unresolved-link="" t="t">T</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Evalutes the given expression and asserts that an exception of type T with the expected message is thrown.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Evalutes the given expression and asserts that an exception of type T with the expected message is thrown.</span> </span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L211" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="isCI-0" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#isCI-0" t="n" class="documentableName ">isCI</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L29" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitAnsiColors-0" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitAnsiColors-0" t="n" class="documentableName ">munitAnsiColors</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L24" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitAppendToFailureMessage-c33" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitAppendToFailureMessage-c33" t="n" class="documentableName ">munitAppendToFailureMessage</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">buildSuffix</span>: <span data-unresolved-link="" t="t">Test</span><span t="k"> =&gt; </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Option.html" t="t">Option</a>[<a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>]): <a href="../../../../munit/TestTransforms$TestTransform.html" t="t">TestTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Optionally augment a failure with additional information.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <div>
+               <p><span><span>Optionally augment a failure with additional information.</span></span></p>
+               <p><span>Failures that are not <code>FailExceptionLike</code> subclasses will be wrapped, if needed. </span></p>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L58" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitCaptureClues-4f1" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitCaptureClues-4f1" t="n" class="documentableName ">munitCaptureClues</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">thunk</span>: <span t="k">=&gt; </span><span t="t">T</span>): (<span data-unresolved-link="" t="t">T</span>, <span data-unresolved-link="" t="t">Clues</span>)
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L367" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitExecutionContext-0" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitExecutionContext-0" t="n" class="documentableName ">munitExecutionContext</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/ExecutionContext.html" t="t">ExecutionContext</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L31" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitFailTransform-0" data-f-keywords="final" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitFailTransform-0" t="n" class="documentableName ">munitFailTransform</a>: <a href="../../../../munit/TestTransforms$TestTransform.html" t="t">TestTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L22" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitFixtures-0" data-f-inherited="Suite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitFixtures-0" t="n" class="documentableName ">munitFixtures</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/Seq.html" t="t">Seq</a>[<span data-unresolved-link="" t="t">AnyFixture</span>[<span t="k">_</span>]]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Fixtures that can be reused for individual test cases or entire suites.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Fixtures that can be reused for individual test cases or entire suites.</span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Suite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Suite.scala#L25" target="_blank">Suite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitFlakyOK-0" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitFlakyOK-0" t="n" class="documentableName ">munitFlakyOK</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L41" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitFlakyTransform-0" data-f-keywords="final" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitFlakyTransform-0" t="n" class="documentableName ">munitFlakyTransform</a>: <a href="../../../../munit/TestTransforms$TestTransform.html" t="t">TestTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L42" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitFutureTransform-0" data-f-keywords="final" data-f-inherited="ValueTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitFutureTransform-0" t="n" class="documentableName ">munitFutureTransform</a>: <a href="../../../../munit/ValueTransforms$ValueTransform.html" t="t">ValueTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">ValueTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/ValueTransforms.scala#L34" target="_blank">ValueTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitIgnore-0" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitIgnore-0" t="n" class="documentableName ">munitIgnore</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Boolean.html" t="t">Boolean</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L25" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitIgnoreSuiteTransform-0" data-f-keywords="final" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitIgnoreSuiteTransform-0" t="n" class="documentableName ">munitIgnoreSuiteTransform</a>: <a href="../../../../munit/SuiteTransforms$SuiteTransform.html" t="t">SuiteTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L26" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitOnlySuiteTransform-0" data-f-keywords="final" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitOnlySuiteTransform-0" t="n" class="documentableName ">munitOnlySuiteTransform</a>: <a href="../../../../munit/SuiteTransforms$SuiteTransform.html" t="t">SuiteTransform</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L30" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitPrint-fffffaf5" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitPrint-fffffaf5" t="n" class="documentableName ">munitPrint</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">clue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L381" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitSuiteTransform-5c0" data-f-keywords="final" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitSuiteTransform-5c0" t="n" class="documentableName ">munitSuiteTransform</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">tests</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>]): <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<span data-unresolved-link="" t="t">Test</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L17" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitSuiteTransforms-0" data-f-inherited="SuiteTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitSuiteTransforms-0" t="n" class="documentableName ">munitSuiteTransforms</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<a href="../../../../munit/SuiteTransforms$SuiteTransform.html" t="t">SuiteTransform</a>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">SuiteTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/SuiteTransforms.scala#L14" target="_blank">SuiteTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitTestTransform-fffff35e" data-f-keywords="final" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitTestTransform-fffff35e" t="n" class="documentableName ">munitTestTransform</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">test</span>: <span data-unresolved-link="" t="t">Test</span>): <span data-unresolved-link="" t="t">Test</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L18" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitTestTransforms-0" data-f-inherited="TestTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitTestTransforms-0" t="n" class="documentableName ">munitTestTransforms</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<a href="../../../../munit/TestTransforms$TestTransform.html" t="t">TestTransform</a>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestTransforms.scala#L15" target="_blank">TestTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitTests-fffffa2b" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitTests-fffffa2b" t="n" class="documentableName ">munitTests</a>(<span t="k"></span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/Seq.html" t="t">Seq</a>[<span data-unresolved-link="" t="t">Test</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>The base class for all test suites</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span>The base class for all test suites</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L27" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitTimeout-0" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitTimeout-0" t="n" class="documentableName ">munitTimeout</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/duration/Duration.html" t="t">Duration</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L42" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitValueTransform-cc2" data-f-keywords="final" data-f-inherited="ValueTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitValueTransform-cc2" t="n" class="documentableName ">munitValueTransform</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">testValue</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/concurrent/Future.html" t="t">Future</a>[<span data-unresolved-link="" t="t">Any</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">ValueTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/ValueTransforms.scala#L19" target="_blank">ValueTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitValueTransforms-0" data-f-inherited="ValueTransforms">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#munitValueTransforms-0" t="n" class="documentableName ">munitValueTransforms</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/immutable/List.html" t="t">List</a>[<a href="../../../../munit/ValueTransforms$ValueTransform.html" t="t">ValueTransform</a>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">ValueTransforms</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/ValueTransforms.scala#L17" target="_blank">ValueTransforms.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="printer-0" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#printer-0" t="n" class="documentableName ">printer</a>: <span data-unresolved-link="" t="t">Printer</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L379" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="test-fffff39f" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#test-fffff39f" t="n" class="documentableName ">test</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">options</span>: <span data-unresolved-link="" t="t">TestOptions</span>)(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">body</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L31" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="test-fffff309" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#test-fffff309" t="n" class="documentableName ">test</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>)(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">body</span>: <span t="k">=&gt; </span><span data-unresolved-link="" t="t">Any</span>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Unit.html" t="t">Unit</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L29" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-fields">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited fields</h4>
+        </div>
+        <div class="documentableElement" id="munitLines-0" data-f-inherited="Assertions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="SchemaSuite.html#munitLines-0" t="n" class="documentableName ">munitLines</a>: <span data-unresolved-link="" t="t">Lines</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Assertions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/Assertions.scala#L22" target="_blank">Assertions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="munitTestsBuffer-0" data-f-keywords="final" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">val </span></span><a href="SchemaSuite.html#munitTestsBuffer-0" t="n" class="documentableName ">munitTestsBuffer</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/mutable/ListBuffer.html" t="t">ListBuffer</a>[<span data-unresolved-link="" t="t">Test</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L25" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+    <section id="Implicits">
+     <div data-togglable="Implicits" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Implicits" class="h400">Implicits</h3>
+      </div>
+      <section id="Inherited-implicits">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited implicits</h4>
+        </div>
+        <div class="documentableElement" id="implicitContext-0" data-f-keywords="implicit" data-f-inherited="BaseFunSuite">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">implicit </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#implicitContext-0" t="n" class="documentableName ">implicitContext</a>: <span data-unresolved-link="" t="t">SuiteContext</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Wraps non-implicit fields as implicit</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span>Wraps non-implicit fields as implicit</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">BaseFunSuite</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/FunSuite.scala#L47" target="_blank">FunSuite.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="testOptionsFromString-fffff818" data-f-keywords="implicit" data-f-inherited="TestOptionsConversions">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">implicit </span></span><span class="kind"><span t="k">def </span></span><a href="SchemaSuite.html#testOptionsFromString-fffff818" t="n" class="documentableName ">testOptionsFromString</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">name</span>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">loc</span>: <span data-unresolved-link="" t="t">Location</span>): <span data-unresolved-link="" t="t">TestOptions</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p><span>Implicitly create a TestOptions given a test name.</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span><span>Implicitly create a TestOptions given a test name.</span><span> This allows writing <code>test("name") { ... }</code> even if <code>test</code> accepts a <code>TestOptions</code> </span></span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">TestOptionsConversions</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/typelevel/fs2-kafka-vulcan/blob/1e5e52580a39b75879cab50d22c842ce9b34198f/munit/shared/src/main/scala/munit/TestOptions.scala#L50" target="_blank">TestOptions.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+   </div>
+  </div>
+ </div>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Type-members">Type members</a><ul><li><a href="#Inherited-classlikes">Inherited classlikes</a></li><li><a href="#Inherited-types">Inherited types</a></li></ul></li><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Inherited-methods">Inherited methods</a></li><li><a href="#Inherited-fields">Inherited fields</a></li></ul></li><li><a href="#Implicits">Implicits</a><ul><li><a href="#Inherited-implicits">Inherited implicits</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/typelevel/fs2-kafka-vulcan"><button class="icon-button gh"></button></a><a href="https://discord.gg/fjqZMuqzAp"><button class="icon-button discord"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div></div></div></body></html>
