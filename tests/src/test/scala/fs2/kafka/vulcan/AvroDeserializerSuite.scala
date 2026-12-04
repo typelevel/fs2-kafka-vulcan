@@ -84,6 +84,23 @@ object AvroDeserializerSuite extends SimpleIOSuite with Checkers {
     } yield result
   }
 
+  test("roundtrips values of recursive types") {
+    for {
+      client <- TestSchemaRegistry[IO].flatMap(_.client.build)
+      result <- (
+        AvroSerializer.default(client).forValue[TestTree],
+        AvroDeserializer.default(client).forValue[TestTree]
+      ).tupled.use { case (serializer, deserializer) =>
+        forall(testTrees) { value =>
+          serializer
+            .serialize("topic", Headers.empty, value)
+            .flatMap(deserializer.deserialize("topic", Headers.empty, _))
+            .map(expect.same(value, _))
+        }
+      }
+    } yield result
+  }
+
   test("decodes values written with compatible schemas") {
     for {
       client <- TestSchemaRegistry[IO].flatMap(_.client.build)

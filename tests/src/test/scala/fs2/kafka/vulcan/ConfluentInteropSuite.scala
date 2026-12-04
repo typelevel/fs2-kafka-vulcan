@@ -31,6 +31,25 @@ object ConfluentInteropSuite extends SimpleIOSuite with Checkers {
     record
   }
 
+  def genericTree(tree: TestTree): GenericRecord = {
+    val schema = new org.apache.avro.Schema.Parser().parse(Codec[TestTree].schema.fold(throw _, _.toString))
+
+    def toRecord(tree: TestTree): GenericRecord = {
+      val record = new GenericData.Record(schema)
+      record.put("name", tree.name)
+      record.put("children", tree.children.map(toRecord).asJava)
+      record
+    }
+
+    toRecord(tree)
+  }
+
+  def testTree(record: GenericRecord): TestTree =
+    TestTree(
+      record.get("name").toString,
+      record.get("children").asInstanceOf[java.util.List[GenericRecord]].asScala.toList.map(testTree)
+    )
+
   def schemaIdOf(bytes: Array[Byte]): Int =
     ByteBuffer.wrap(bytes, 1, 4).getInt
 
@@ -57,6 +76,36 @@ object ConfluentInteropSuite extends SimpleIOSuite with Checkers {
         forall(testRecords) { value =>
           for {
             bytes <- IO.blocking(serializer.serialize("topic", genericRecord(value)))
+            read <- deserializer.deserialize("topic", Headers.empty, bytes)
+          } yield expect.same(value, read)
+        }
+      }
+    }
+  }
+
+  test("the Confluent deserializer reads values of recursive types written by the serializer") {
+    InteropRegistry.resource.use { registry =>
+      val deserializer = registry.confluentDeserializer
+      AvroSerializer.default(registry.client).forValue[TestTree].use { serializer =>
+        forall(testTrees) { value =>
+          for {
+            bytes <- serializer.serialize("topic", Headers.empty, value)
+            read <- IO.blocking(deserializer.deserialize("topic", bytes))
+          } yield matches(read) { case record: GenericRecord =>
+            expect.same(value, testTree(record))
+          }
+        }
+      }
+    }
+  }
+
+  test("the deserializer reads values of recursive types written by the Confluent serializer") {
+    InteropRegistry.resource.use { registry =>
+      val serializer = registry.confluentSerializer()
+      AvroDeserializer.default(registry.client).forValue[TestTree].use { deserializer =>
+        forall(testTrees) { value =>
+          for {
+            bytes <- IO.blocking(serializer.serialize("topic", genericTree(value)))
             read <- deserializer.deserialize("topic", Headers.empty, bytes)
           } yield expect.same(value, read)
         }
