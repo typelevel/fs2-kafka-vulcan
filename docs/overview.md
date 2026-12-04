@@ -16,6 +16,8 @@ Published for Scala @SCALA_PUBLISH_VERSIONS@.
 
 For changes between versions, please refer to the [release notes](https://github.com/typelevel/fs2-kafka-vulcan/releases).
 
+To upgrade from 4.x, refer to the [migration guide](migration.md).
+
 For checking whether codecs are compatible with a schema registry in tests, there is a [MUnit testkit](testing.md#munit-testkit).
 
 ### Signatures
